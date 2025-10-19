@@ -1,0 +1,7 @@
+0582/16,mohammed usman,usmantesfaye@gmail.com,0911223344,Software Engineering,2016,mame2
+0583/16,Ahmed Nuru,ahmed.nuru@gmail.com,0911334455,Accounting,2016,ahmedn16
+0584/16,Hana Tadesse,hana.tadesse@gmail.com,0911445566,Civil Engineering,2016,hanat16
+0585/16,Getachew Alemu,getachew.alemu@gmail.com,0911556677,Law,2016,getalaw16
+0586/16,Mubarek Mohammed,muba7056@gmail.com,0970563833,Software Engineering,2016,mubaman
+0587/16,Blen Gebremariam,blen.gebre@gmail.com,0911667788,Marketing,2016,blencode
+0588/16,Yonas Demissie,yonas.demissie@gmail.com,0911778899,Information Systems,2016,yontech

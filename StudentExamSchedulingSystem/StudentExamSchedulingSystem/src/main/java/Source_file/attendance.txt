@@ -1,0 +1,60 @@
+0582/16,101,Introduction to Databases,2024-06-01,08:00
+0582/16,102,Discrete Mathematics,2024-06-05,14:00
+0582/16,103,Object Oriented Programming,2024-06-10,09:30
+0582/16,101,Introduction to Databases,2024-06-01,08:00
+0582/16,102,Discrete Mathematics,2024-06-05,14:00
+0582/16,103,Object Oriented Programming,2024-06-10,09:30
+0582/16,101,Introduction to Databases,2024-06-01,08:00
+0582/16,102,Discrete Mathematics,2024-06-05,14:00
+0582/16,103,Object Oriented Programming,2024-06-10,09:30
+0582/16,101,Introduction to Databases,2024-06-01,08:00
+0582/16,102,Discrete Mathematics,2024-06-05,14:00
+0582/16,103,Object Oriented Programming,2024-06-10,09:30
+0582/16,101,Introduction to Databases,2024-06-01,08:00
+0582/16,102,Discrete Mathematics,2024-06-05,14:00
+0582/16,103,Object Oriented Programming,2024-06-10,09:30
+0586/16,101,Introduction to Databases,2023-06-01,08:00
+0586/16,102,Discrete Mathematics,2023-06-05,14:00
+0586/16,103,c++ programming,2023-06-10,09:30
+0586/16,104,geography,2023-06-10,09:30
+0586/16,105,history,2022-06-10,09:30
+0586/16,101,Introduction to Databases,2023-06-01,08:00
+0586/16,102,Discrete Mathematics,2023-06-05,14:00
+0586/16,103,c++ programming,2023-06-10,09:30
+0586/16,104,geography,2023-06-10,09:30
+0586/16,105,history,2022-06-10,09:30
+0582/16,101,Introduction to Databases,2023-06-01,08:00
+0582/16,102,Discrete Mathematics,2023-06-05,14:00
+0582/16,103,c++ programming,2023-06-10,09:30
+0582/16,104,geography,2023-06-10,09:30
+0582/16,105,history,2022-06-10,09:30
+0582/16,101,Introduction to Databases,2023-06-01,08:00
+0582/16,102,Discrete Mathematics,2023-06-05,14:00
+0582/16,103,c++ programming,2023-06-10,09:30
+0582/16,104,geography,2023-06-10,09:30
+0582/16,105,history,2022-06-10,09:30
+0582/16,101,Introduction to Databases,2023-06-01,08:00
+0582/16,102,Discrete Mathematics,2023-06-05,14:00
+0582/16,103,c++ programming,2023-06-10,09:30
+0582/16,104,geography,2023-06-10,09:30
+0582/16,105,history,2022-06-10,09:30
+0582/16,101,Introduction to Databases,2023-06-01,08:00
+0582/16,102,Discrete Mathematics,2023-06-05,14:00
+0582/16,103,c++ programming,2023-06-10,09:30
+0582/16,104,geography,2023-06-10,09:30
+0582/16,105,history,2022-06-10,09:30
+0586/16,101,Introduction to Databases,2023-06-01,08:00
+0586/16,102,Discrete Mathematics,2023-06-05,14:00
+0586/16,103,c++ programming,2023-06-10,09:30
+0586/16,104,geography,2023-06-10,09:30
+0586/16,105,history,2022-06-10,09:30
+0582/16,101,Introduction to Databases,2023-06-01,08:00
+0582/16,102,Discrete Mathematics,2023-06-05,14:00
+0582/16,103,c++ programming,2023-06-10,09:30
+0582/16,104,geography,2023-06-10,09:30
+0582/16,105,history,2022-06-10,09:30
+0586/16,101,Introduction to Databases,2023-06-01,08:00
+0586/16,102,Discrete Mathematics,2023-06-05,14:00
+0586/16,103,c++ programming,2023-06-10,09:30
+0586/16,104,geography,2023-06-10,09:30
+0586/16,105,history,2022-06-10,09:30

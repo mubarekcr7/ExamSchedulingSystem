@@ -1,0 +1,6 @@
+pawlos,pawlos@gmail.com,admin,1234,aa0099,major,admin
+mubarek,muba@gmial,muba,1234,0878787,software enginnering,student
+mohamed,saud@gmail.com,bebisha,m12m34,nsr/0584/16,seng,student
+temesgen,temesgen@gmail.com,temesgen2,teme,0586/13,software,student
+amrudin,amru@gmail.com,amry,amruman,059011,software,student
+mohammed,mame@gmail.com,mameman2,mame1234,0587/13,it,student
